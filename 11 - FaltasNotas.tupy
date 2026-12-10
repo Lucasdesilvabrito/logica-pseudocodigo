@@ -1,0 +1,15 @@
+# Declarar variáveis
+real nota
+inteiro faltas
+
+ler(nota,faltas)
+
+
+se faltas > 15:
+    escrever("reprovado por presenca")
+senao:
+    se nota >= 50.0:
+        escrever("aprovado")
+    senao:
+        escrever("reprovado por nota")
+    

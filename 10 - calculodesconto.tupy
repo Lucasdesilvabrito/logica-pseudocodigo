@@ -1,0 +1,11 @@
+# Declarar variáveis
+real valor 
+
+ler(valor)
+
+
+se valor > 100.0:
+    escrever("ganhou 10% de desconto, valor final:",valor*0.90)
+senao:
+    escrever("ganhou 5% de desconto, valor final:",valor*0.95)
+    

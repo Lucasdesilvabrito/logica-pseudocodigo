@@ -1,0 +1,14 @@
+# Declarar variáveis
+inteiro A 
+inteiro B 
+
+ler(A)
+
+
+se A mod 2 != 0:
+    B <- A + 8
+    escrever("O numero é impar, adicao:",B)
+senao:
+    B <- A + 5
+    escrever("O numero é par, adicao:",B)
+    

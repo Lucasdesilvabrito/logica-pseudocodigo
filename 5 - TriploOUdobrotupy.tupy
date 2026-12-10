@@ -1,0 +1,14 @@
+# Declarar variáveis
+inteiro A
+inteiro C
+
+# Entrada de dados
+ler(A)
+
+# Verificar se A e B são iguais
+se A > 0:
+    C <- A * 2
+    escrever("O valor é positivo. Dobro:", C)
+senão:
+    C <- A * 3
+    escrever("O valor é negativo. triplo:", C)

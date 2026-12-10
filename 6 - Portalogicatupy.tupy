@@ -1,0 +1,13 @@
+# Declarar variáveis
+lógico A <- falso
+lógico B <- verdadeiro
+
+
+
+se A == falso e B == falso:
+    escrever("verdadeiro, ambos sao falsos")
+senão se A == verdadeiro e B == verdadeiro:
+    escrever("verdadeiro, ambos sao verdadeiros")
+    
+senao:
+    escrever("falso, um deles e falso o outro é verdadeiro")

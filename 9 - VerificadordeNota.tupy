@@ -1,0 +1,12 @@
+# Declarar variáveis
+real nota 
+
+ler(nota)
+
+
+se nota >= 7.0:
+    escrever("Aprovado")
+senao se nota >= 5.0 e nota <= 6.9:
+    escrever("Na recuperacao")
+senao:
+    escrever("Reprovado")

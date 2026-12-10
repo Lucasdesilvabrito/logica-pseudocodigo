@@ -1,0 +1,11 @@
+# Declarar variáveis
+inteiro A 
+
+ler(A)
+
+
+se A mod 3 = 0 e A mod 5 = 0:
+    escrever("é multiplo de 3 e 5:")
+senao:
+    escrever("Não é multiplo de 3 e 5")
+    
